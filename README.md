@@ -1,8 +1,8 @@
 # KARTU REMBULAN — The Moonlit Deck
 
-![Competition](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)
-![Rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/Wanxt27/best-roguelike-deckbuilder-game-20261212-1600-entry/rank.svg)
-![Reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/Wanxt27/best-roguelike-deckbuilder-game-20261212-1600-entry/reward.svg)
+[![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/Wanxt27/best-roguelike-deckbuilder-game-20261212-1600-entry/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/Wanxt27/best-roguelike-deckbuilder-game-20261212-1600-entry/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
 
 A roguelike deckbuilder set in a moonlit Indonesian night archipelago.
 You are the keeper of a floating lighthouse. Storm spirits — reef crabs,
